@@ -731,174 +731,641 @@
      UPCOMING ACTIVITIES
 =================================================== -->
 
-<div class="upcoming-activities reveal">
-
-    <div class="upcoming-header">
-
-        <div class="upcoming-title">
-
-            <div class="upcoming-icon">
-                <i class="fa-solid fa-calendar-days"></i>
-            </div>
-
-            <div>
-                <span class="upcoming-label">
-                    WHAT'S COMING UP
-                </span>
-
-                <h3>
-                    Upcoming Activities
-                </h3>
-            </div>
-
-        </div>
-
-        <div class="swipe-hint">
-            <span>Swipe</span>
-            <i class="fa-solid fa-arrow-right"></i>
-        </div>
-
-    </div>
-
-
-    <div class="activities-slider">
-
-
-
-
-        <!-- NOVEMBER -->
-
-        <article class="activity-card">
-
-            <div class="activity-image">
-                <img src="images/kickcancer.jpeg"
-                     alt="3AM Football Tournament">
-            </div>
-
-            <div class="activity-content">
-
-                <div class="activity-month">
-                    NOVEMBER 2026
-                </div>
-
-                <div class="activity-badge">
-                    <i class="fa-solid fa-futbol"></i>
-                    COMMUNITY
-                </div>
-
-                <h3>
-                    2nd Edition of 3AM Football Tournament
-                </h3>
-
-                <p>
-                    The 2nd edition of the 3AM Football Tournament
-                    will bring young people and communities together
-                    through sport, friendship, healthy competition
-                    and positive community engagement.
-                </p>
-
-                <div class="activity-event">
-
-                    <i class="fa-solid fa-trophy"></i>
-
-                   <a href="https://drive.google.com/drive/folders/1uS8piAfYIcddvnOvuCcwHVzBc4fcTtu5"
-   target="_blank"
-   class="tournament-btn">
-   📸 WATCH PREVIOUS TOURNAMENT PHOTO HIGHLIGHTS
-</a>
+<section class="upcoming-activities-2027" id="upcoming-activities">
 
 <style>
-.tournament-btn {
-  display: inline-block;
-  background: #f47b20;
-  color: #fff;
-  padding: 10px 18px;
-  border-radius: 5px;
-  text-decoration: none;
-  font-weight: 600;
-  font-size: 14px;
-  animation: blink 1.3s infinite;
+.upcoming-activities-2027 {
+    --orange: #f47b20;
+    --dark: #222;
+    --muted: #777;
+
+    width: 100%;
+    padding: 35px 0;
+    font-family: inherit;
+    overflow: hidden;
 }
 
-@keyframes blink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: .55; }
+.upcoming-activities-2027 * {
+    box-sizing: border-box;
+}
+
+/* HEADER */
+
+.upcoming-activities-2027 .upcoming-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.upcoming-activities-2027 .upcoming-label {
+    color: var(--orange);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.upcoming-activities-2027 .upcoming-header h3 {
+    font-size: 24px;
+    margin: 5px 0 0;
+    color: var(--dark);
+}
+
+.upcoming-activities-2027 .swipe-hint {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* INTRO */
+
+.upcoming-activities-2027 .quarter-intro {
+    background: #fff7f1;
+    border-left: 3px solid var(--orange);
+    padding: 18px;
+    margin-bottom: 22px;
+    border-radius: 5px;
+}
+
+.upcoming-activities-2027 .quarter-intro span {
+    color: var(--orange);
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.upcoming-activities-2027 .quarter-intro p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #555;
+    margin: 8px 0 0;
+}
+
+/* SLIDER */
+
+.upcoming-activities-2027 .activities-slider {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding: 3px 2px 15px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+.upcoming-activities-2027 .activities-slider::-webkit-scrollbar {
+    display: none;
+}
+
+/* CARDS */
+
+.upcoming-activities-2027 .activity-card {
+    flex: 0 0 280px;
+    scroll-snap-align: start;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 19px;
+}
+
+.upcoming-activities-2027 .activity-icon {
+    width: 35px;
+    height: 35px;
+    background: #fff1e6;
+    color: var(--orange);
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.upcoming-activities-2027 .activity-month {
+    color: var(--orange);
+    font-size: 10px;
+    font-weight: 800;
+    margin-bottom: 9px;
+}
+
+.upcoming-activities-2027 .activity-badge {
+    display: inline-block;
+    background: #f6f6f6;
+    color: #666;
+    padding: 5px 8px;
+    border-radius: 3px;
+    font-size: 9px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.upcoming-activities-2027 .activity-content h3 {
+    font-size: 16px;
+    line-height: 1.45;
+    color: var(--dark);
+    margin: 0 0 9px;
+}
+
+.upcoming-activities-2027 .activity-content p {
+    font-size: 12px;
+    line-height: 1.75;
+    color: var(--muted);
+    margin: 0 0 15px;
+}
+
+.upcoming-activities-2027 .activity-event {
+    border-top: 1px solid #eee;
+    padding-top: 12px;
+    color: var(--orange);
+    font-size: 10px;
+    font-weight: 800;
+}
+
+/* NAVIGATION */
+
+.upcoming-activities-2027 .activity-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.upcoming-activities-2027 .activity-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.upcoming-activities-2027 .activity-dot {
+    width: 7px;
+    height: 7px;
+    background: #ddd;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.upcoming-activities-2027 .activity-dot.active {
+    width: 20px;
+    background: var(--orange);
+}
+
+.upcoming-activities-2027 .slider-controls {
+    display: flex;
+    gap: 8px;
+}
+
+.upcoming-activities-2027 .slider-controls button {
+    width: 32px;
+    height: 32px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    color: var(--orange);
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.upcoming-activities-2027 .slider-controls button:hover {
+    background: var(--orange);
+    color: white;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .upcoming-activities-2027 {
+        padding: 25px 0;
+    }
+
+    .upcoming-activities-2027 .upcoming-header h3 {
+        font-size: 21px;
+    }
+
+    .upcoming-activities-2027 .activity-card {
+        flex: 0 0 82%;
+    }
+
+}
+
+/* TABLET */
+
+@media (min-width: 601px) and (max-width: 899px) {
+
+    .upcoming-activities-2027 .activity-card {
+        flex: 0 0 300px;
+    }
+
+}
+
+/* DESKTOP: EXACTLY TWO CARDS VISIBLE */
+
+@media (min-width: 900px) {
+
+    .upcoming-activities-2027 .activities-slider {
+        gap: 20px;
+    }
+
+    .upcoming-activities-2027 .activity-card {
+        flex: 0 0 calc((100% - 20px) / 2);
+        padding: 25px;
+        border-radius: 10px;
+    }
+
+    .upcoming-activities-2027 .activity-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
+        margin-bottom: 17px;
+    }
+
+    .upcoming-activities-2027 .activity-content h3 {
+        font-size: 18px;
+    }
+
+    .upcoming-activities-2027 .activity-content p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .upcoming-activities-2027 * {
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+
 }
 </style>
 
-                </div>
 
-            </div>
+<!-- HEADER -->
 
-            <div class="activity-number">
-                02
-            </div>
+<div class="upcoming-header">
 
-        </article>
-
-
-
-        <!-- DECEMBER -->
-
-        <article class="activity-card">
-
-            <div class="activity-image">
-                <img src="images/gala4.jpeg"
-                     alt="Voluntary Blood Donation Drive">
-            </div>
-
-            <div class="activity-content">
-
-                <div class="activity-month">
-                    DECEMBER 2026
-                </div>
-
-                <div class="activity-badge">
-                    <i class="fa-solid fa-heart-pulse"></i>
-                    BLOOD DONATION
-                </div>
-
-                <h3>
-                    National Blood Donor Day
-                </h3>
-
-                <p>
-                    December will feature activities recognising
-                    the importance of voluntary blood donation and
-                    celebrating individuals who give the gift of
-                    life through blood donation.
-                </p>
-
-                <div class="activity-event">
-
-                    <i class="fa-solid fa-droplet"></i>
-
-                    <span>
-                        Voluntary Blood Donation Drive
-                    </span>
-
-                </div>
-
-            </div>
-
-            <div class="activity-number">
-                03
-            </div>
-
-        </article>
-
+    <div>
+        <span class="upcoming-label">WHAT'S COMING UP</span>
+        <h3>Upcoming Activities</h3>
     </div>
 
+    <div class="swipe-hint">Swipe to explore →</div>
 
-    <div class="activity-dots">
+</div>
+
+
+<!-- INTRO -->
+
+<div class="quarter-intro">
+
+    <span>JANUARY – MARCH 2027</span>
+
+    <p>
+        A new year of purpose, impact and community engagement.
+        Explore the planned programmes of Aisha Abba Abdullahi
+        Memorial Foundation as we strengthen cancer awareness,
+        promote voluntary blood donation and support individuals
+        and families affected by blood cancer.
+    </p>
+
+</div>
+
+
+<!-- ACTIVITIES SLIDER -->
+
+<div class="activities-slider" id="activitiesSlider2027">
+
+
+    <!-- 01 FOOTBALL -->
+
+    <article class="activity-card">
+
+        <div class="activity-icon">
+            <i class="fa-solid fa-futbol"></i>
+        </div>
+
+        <div class="activity-month">FIRST QUARTER 2027</div>
+
+        <div class="activity-badge">SPORTS & COMMUNITY</div>
+
+        <div class="activity-content">
+
+            <h3>2nd Edition of 3AMF Football Tournament</h3>
+
+            <p>
+                Kick Cancer Away! Bringing young people and
+                communities together through football to promote
+                cancer awareness, healthy living, friendship
+                and positive community engagement.
+            </p>
+
+            <div class="activity-event">KICK CANCER AWAY</div>
+
+        </div>
+
+    </article>
+
+
+    <!-- 02 STAKEHOLDER FORUM -->
+
+    <article class="activity-card">
+
+        <div class="activity-icon">
+            <i class="fa-solid fa-handshake"></i>
+        </div>
+
+        <div class="activity-month">FIRST QUARTER 2027</div>
+
+        <div class="activity-badge">STAKEHOLDER ENGAGEMENT</div>
+
+        <div class="activity-content">
+
+            <h3>3AMF Comprehensive Stakeholder Engagement Forum</h3>
+
+            <p>
+                Bringing together key stakeholders, health
+                professionals, organisations and partners to
+                strengthen collaboration and advance collective
+                action against blood cancer.
+            </p>
+
+            <div class="activity-event">
+                PARTNERSHIP & COLLABORATION
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <!-- 03 COMMUNITY AWARENESS -->
+
+    <article class="activity-card">
+
+        <div class="activity-icon">
+            <i class="fa-solid fa-bullhorn"></i>
+        </div>
+
+        <div class="activity-month">FIRST QUARTER 2027</div>
+
+        <div class="activity-badge">PUBLIC AWARENESS</div>
+
+        <div class="activity-content">
+
+            <h3>Community Sensitisation, Advocacy & Awareness</h3>
+
+            <p>
+                Engaging communities through education and
+                advocacy on blood cancer, early awareness,
+                timely medical attention and the importance
+                of voluntary blood donation.
+            </p>
+
+            <div class="activity-event">COMMUNITY OUTREACH</div>
+
+        </div>
+
+    </article>
+
+
+    <!-- 04 BLOOD DONATION -->
+
+    <article class="activity-card">
+
+        <div class="activity-icon">
+            <i class="fa-solid fa-droplet"></i>
+        </div>
+
+        <div class="activity-month">FIRST QUARTER 2027</div>
+
+        <div class="activity-badge">BLOOD DONATION</div>
+
+        <div class="activity-content">
+
+            <h3>3AMF Voluntary Blood Donation Drives</h3>
+
+            <p>
+                Mobilising voluntary blood donors and promoting
+                regular, safe blood donation to support patients
+                who depend on timely access to blood.
+            </p>
+
+            <div class="activity-event">GIVE BLOOD. SAVE LIVES.</div>
+
+        </div>
+
+    </article>
+
+
+    <!-- 05 NICRAT VISIT -->
+
+    <article class="activity-card">
+
+        <div class="activity-icon">
+            <i class="fa-solid fa-hospital"></i>
+        </div>
+
+        <div class="activity-month">FIRST QUARTER 2027</div>
+
+        <div class="activity-badge">INSTITUTIONAL ENGAGEMENT</div>
+
+        <div class="activity-content">
+
+            <h3>Familiarisation Visit to NICRAT</h3>
+
+            <p>
+                A visit to the Nigerian Institute for Cancer
+                Research and Treatment (NICRAT) to explore
+                collaboration and strengthen institutional
+                engagement in cancer advocacy.
+            </p>
+
+            <div class="activity-event">NICRAT – NIGERIA</div>
+
+        </div>
+
+    </article>
+
+
+    <!-- 06 NCS VISIT -->
+
+    <article class="activity-card">
+
+        <div class="activity-icon">
+            <i class="fa-solid fa-building"></i>
+        </div>
+
+        <div class="activity-month">FIRST QUARTER 2027</div>
+
+        <div class="activity-badge">PARTNERSHIP</div>
+
+        <div class="activity-content">
+
+            <h3>Familiarisation Visit to Nigeria Cancer Society</h3>
+
+            <p>
+                Engaging the Nigeria Cancer Society (NCS) to
+                establish stronger relationships, explore
+                partnerships and promote shared cancer
+                awareness efforts.
+            </p>
+
+            <div class="activity-event">COLLABORATIVE ADVOCACY</div>
+
+        </div>
+
+    </article>
+
+
+    <!-- 07 HOSPITAL VISITS -->
+
+    <article class="activity-card">
+
+        <div class="activity-icon">
+            <i class="fa-solid fa-heart"></i>
+        </div>
+
+        <div class="activity-month">FIRST QUARTER 2027</div>
+
+        <div class="activity-badge">PATIENT SUPPORT</div>
+
+        <div class="activity-content">
+
+            <h3>Hospital Visits & Psychosocial Support</h3>
+
+            <p>
+                Visiting hospitals to offer psychosocial support,
+                encouragement and compassionate engagement
+                to blood cancer patients and their caregivers.
+            </p>
+
+            <div class="activity-event">CARE. SUPPORT. HOPE.</div>
+
+        </div>
+
+    </article>
+
+
+</div>
+
+
+<!-- NAVIGATION -->
+
+<div class="activity-navigation">
+
+    <div class="activity-dots" id="activityDots2027">
 
         <span class="activity-dot active"></span>
         <span class="activity-dot"></span>
         <span class="activity-dot"></span>
+        <span class="activity-dot"></span>
+        <span class="activity-dot"></span>
+        <span class="activity-dot"></span>
+        <span class="activity-dot"></span>
+
+    </div>
+
+    <div class="slider-controls">
+
+        <button type="button"
+                id="activityPrev2027"
+                aria-label="Previous activity">←</button>
+
+        <button type="button"
+                id="activityNext2027"
+                aria-label="Next activity">→</button>
 
     </div>
 
 </div>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+(function () {
+
+    const section = document.getElementById('upcoming-activities');
+
+    if (!section) return;
+
+    const slider = section.querySelector('#activitiesSlider2027');
+
+    const cards = [...slider.querySelectorAll('.activity-card')];
+
+    const dots = [...section.querySelectorAll('.activity-dot')];
+
+    const prev = section.querySelector('#activityPrev2027');
+
+    const next = section.querySelector('#activityNext2027');
+
+    function updateDots() {
+
+        let active = 0;
+        let smallestDistance = Infinity;
+
+        cards.forEach((card, index) => {
+
+            const distance = Math.abs(
+                card.offsetLeft - slider.offsetLeft - slider.scrollLeft
+            );
+
+            if (distance < smallestDistance) {
+                smallestDistance = distance;
+                active = index;
+            }
+
+        });
+
+        dots.forEach((dot, index) => {
+            dot.classList.toggle('active', index === active);
+        });
+
+    }
+
+    function moveSlider(direction) {
+
+        const cardWidth = cards[0].getBoundingClientRect().width;
+
+        const gap = window.innerWidth >= 900 ? 20 : 15;
+
+        slider.scrollBy({
+            left: direction * (cardWidth + gap),
+            behavior: 'smooth'
+        });
+
+    }
+
+    next.addEventListener('click', () => moveSlider(1));
+
+    prev.addEventListener('click', () => moveSlider(-1));
+
+    dots.forEach((dot, index) => {
+
+        dot.addEventListener('click', () => {
+
+            slider.scrollTo({
+                left: cards[index].offsetLeft - slider.offsetLeft,
+                behavior: 'smooth'
+            });
+
+        });
+
+    });
+
+    slider.addEventListener('scroll', updateDots, {
+        passive: true
+    });
+
+    window.addEventListener('resize', updateDots);
+
+    updateDots();
+
+})();
+</script>
+
+</section>
 
 
         <!-- ==================================================
